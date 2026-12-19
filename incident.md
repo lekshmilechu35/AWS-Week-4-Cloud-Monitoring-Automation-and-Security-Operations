@@ -36,7 +36,7 @@ The service was restarted using:
 The service status was verified as active (running).
 
 ### 6. Evidence
-The incident logs were saved in `incident_logs.txt`.
+The incident logs were saved in `logs.png`.
 
 ### 7. Cleanup
 After collecting the evidence, the temporary test service was stopped, disabled, and its service file was removed.
